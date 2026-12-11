@@ -1,4 +1,4 @@
-LIVE LAYOUT EDITOR WEBSITE — NO LOGIN
+LIVEFORGE WEBSITE — NO LOGIN
 ===================================
 1. Extract this ZIP.
 2. Open index.html, or double-click START-WEBSITE.cmd on Windows.

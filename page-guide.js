@@ -31,7 +31,7 @@
   const lessons = {
     'workshop-title': [
       'Welcome to the workshop',
-      'Live Layout Editor lets you try design changes right in your browser. You can move, resize, recolor, and edit elements. On a live website, changes are temporary. Saving to project files needs a connected local project.',
+      'LiveForge lets you try design changes right in your browser. You can move, resize, recolor, and edit elements. On a live website, changes are temporary. Saving to project files needs a connected local project.',
     ],
     playground: [
       'Try the demo',

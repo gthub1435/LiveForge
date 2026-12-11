@@ -1,4 +1,4 @@
-LIVE LAYOUT EDITOR 3.11 — HOW TO USE
+LIVEFORGE 3.11 — HOW TO USE
 =================================
 
 INSTALL ONCE (WINDOWS)

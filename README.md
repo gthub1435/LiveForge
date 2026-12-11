@@ -1,4 +1,4 @@
-# Live Layout Editor — Website source
+# LiveForge — Website source
 
 Complete static website: HTML, CSS, JavaScript, logo, illustrated installation guide,
 interactive demo, and the v3.11 extension download.
