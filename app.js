@@ -228,11 +228,11 @@ review.addEventListener('click', (event) => {
 });
 const illustrations = {
   download:
-    '<div class="illus-window"><div class="illus-bar"><span>Downloads</span><span>↓</span></div><div class="illus-body"><div class="illus-row selected"><span>▣</span><b>live-layout-editor-plugin.zip</b><small>v3.11</small></div><div class="illus-note">Right-click the downloaded ZIP</div><div class="illus-cta">Extract All…</div><p class="illus-note">Keep the extracted folder in a permanent location.</p></div></div>',
+    '<div class="illus-window"><div class="illus-bar"><span>Downloads</span><span>↓</span></div><div class="illus-body"><div class="illus-row selected"><span>▣</span><b>LiveForge-v3.11.0-Glass-Branded-Setup.exe</b><small>v3.11</small></div><div class="illus-note">Open the downloaded Windows installer</div><div class="illus-cta">Run setup</div><p class="illus-note">Setup places the extension files in your user folder.</p></div></div>',
   chrome:
-    '<div class="illus-window"><div class="illus-bar"><span>chrome://extensions</span><span>Developer mode &nbsp; <i class="illus-switch"></i></span></div><div class="illus-body"><div class="illus-cta">Load unpacked</div><div class="illus-row selected"><span>▱</span><b>LiveForge-Plugin / extension</b></div><p class="illus-note">Select the extension subfolder, not the ZIP.</p></div></div>',
+    '<div class="illus-window"><div class="illus-bar"><span>chrome://extensions</span><span>Developer mode &nbsp; <i class="illus-switch"></i></span></div><div class="illus-body"><div class="illus-cta">Load unpacked</div><div class="illus-row selected"><span>▱</span><b>.live-layout-editor / extension</b></div><p class="illus-note">Select the extension folder created by setup.</p></div></div>',
   companion:
-    '<div class="illus-window"><div class="illus-bar"><span>Your extracted package</span><span>WINDOWS</span></div><div class="illus-body"><div class="illus-row"><span>▱</span><b>extension</b></div><div class="illus-row selected"><span>⌘</span><b>INSTALL-COMPANION.cmd</b><small>RUN ONCE</small></div><p class="illus-note">Node.js 20+ installed · Full package extracted</p></div></div>',
+    '<div class="illus-window"><div class="illus-bar"><span>LiveForge setup</span><span>WINDOWS</span></div><div class="illus-body"><div class="illus-row"><span>▱</span><b>extension</b></div><div class="illus-row selected"><span>⌘</span><b>Local companion</b><small>INSTALLED BY SETUP</small></div><p class="illus-note">Requires Node.js 20+ and npm</p></div></div>',
   connect:
     '<div class="illus-window"><div class="illus-bar"><span>http://localhost:3000</span><span>YOUR PROJECT</span></div><div class="illus-body"><b>LiveForge / Local project</b><br><div class="illus-cta">Choose project folder…</div><div class="illus-row selected"><span>▱</span><b>D:\\projects\\your-project</b></div><p class="illus-note">Connected to this exact localhost origin.</p></div></div>',
   edit: '<div class="illus-window"><div class="illus-bar"><span>Your page</span><span>VISUAL EDITING</span></div><div class="illus-body"><div class="illus-selected"><span class="handle tl"></span><span class="handle br"></span><span class="illus-big">Your next idea.</span></div><div class="illus-row"><b>Move &nbsp; Resize &nbsp; Color &nbsp; Live CSS</b></div><p class="illus-note">Double-click to select · Right-click for options</p></div></div>',
@@ -243,21 +243,21 @@ const illustrations = {
 };
 const localSteps = [
   {
-    title: 'Download & extract',
+    title: 'Download and run setup',
     detail:
-      'Download the v3.11 ZIP below. Use <strong>Extract All</strong> and keep the entire extracted package in a permanent folder. Don’t run the setup script from inside the ZIP.',
+      'Install <strong>Node.js 20+</strong> with npm, then download and run the Windows <strong>.exe</strong> below. Setup places the extension files in your user folder and installs the local companion.',
     picture: 'download',
   },
   {
     title: 'Load the Chrome extension',
     detail:
-      'Open <code>chrome://extensions</code>. Enable <strong>Developer mode</strong>, choose <strong>Load unpacked</strong>, and select the package’s <code>extension</code> subfolder. Pin its icon for easy access.',
+      'Open <code>chrome://extensions</code>. Enable <strong>Developer mode</strong>, choose <strong>Load unpacked</strong>, and select <code>%USERPROFILE%&#92;.live-layout-editor&#92;extension</code>. Pin its icon for easy access.',
     picture: 'chrome',
   },
   {
-    title: 'Install the local companion',
+    title: 'Check the local companion',
     detail:
-      'For source saving on Windows, install <strong>Node.js 20+</strong>, then run <code>INSTALL-COMPANION.cmd</code> from the fully extracted package. This installs and registers the companion in your user folder.',
+      'The Windows installer registers the local companion for source saving. Confirm that setup completed successfully before connecting a local project.',
     picture: 'companion',
   },
   {

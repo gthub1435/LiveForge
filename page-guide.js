@@ -59,7 +59,7 @@
     ],
     install: [
       'Install and get started',
-      'Download and extract the ZIP. Open chrome://extensions, turn on Developer mode, choose Load unpacked, and select the extension folder. For local source saving, also follow the included companion setup instructions and connect your project folder.',
+      'Install Node.js 20+ with npm, then download and run the Windows installer. Open chrome://extensions, turn on Developer mode, choose Load unpacked, and select the extension folder created by setup. Connect your project folder to save changes to source.',
     ],
     compatibility: [
       'Which projects are supported?',
@@ -75,7 +75,7 @@
     ],
     download: [
       'Get the extension',
-      'Press Download v3.11 to save the plugin ZIP. Extract it before installing. The ZIP includes the extension and setup instructions. Downloading alone does not install it in Chrome or connect your project.',
+      'Press Download for Windows (.exe) to save the LiveForge installer. Run setup, then follow the installation guide to load the extension in Chrome.',
     ],
   };
   const sections = [...document.querySelectorAll('main section')];
