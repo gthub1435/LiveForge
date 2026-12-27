@@ -269,13 +269,13 @@ const localSteps = [
   {
     title: 'Start editing visually',
     detail:
-      'Return to localhost. Open the extension and choose <strong>Start local project editing</strong>. Double-click an object; right-click for options. Ctrl-click or drag a selection box for multiple objects. Click outside to finish a preview edit.',
+      'Return to localhost. Open LiveForge, click <strong>OK - Continue</strong>, then <strong>Start Editing</strong>. Double-click to select an object. Drag a corner or border to resize, or open <strong>Live CSS</strong> and click the swatch next to <strong>Text color</strong> to choose a color. For a second monitor, use <strong>Open controls window</strong>.',
     picture: 'edit',
   },
   {
     title: 'Review & apply to code',
     detail:
-      'Save all open files in your editor. Click <strong>Apply changes in code</strong>, review the proposed source changes, then confirm. Supported edits update the original files. If a match is ambiguous or a file conflicts, resolve it before applying.',
+      'Save all open files in your editor. Click <strong>Apply changes in code</strong>, review the proposed source changes, then confirm. Supported edits update the original files. Reload localhost to verify that the saved changes are still there. If a match is ambiguous or a file conflicts, resolve it before applying.',
     picture: 'apply',
   },
 ];

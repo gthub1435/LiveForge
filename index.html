@@ -265,8 +265,10 @@
             <span class="feature-number">[ 01 ]</span>
             <h3>Work with the page.<br />Not around it.</h3>
             <p>
-              Double-click to select. Right-click for tools. Ctrl-click to build a selection, or
-              draw a rectangle around the objects you want to move together.
+              Double-click to select an element. Drag <strong>Move</strong> to reposition it or
+              right-click for more tools. Ctrl-click to select several elements, or draw a rectangle
+              around them. When you select something near the edge of the page, LiveForge shifts
+              the controls into view.
             </p>
             <figure class="workbench-art">
               <img
@@ -287,23 +289,25 @@
               <span class="feature-number"
                 >[ 02 ] <svg><use href="#code" /></svg
               ></span>
-              <h3>CSS that follows your thinking.</h3>
+              <h3>Find the CSS you need.</h3>
               <p>
-                Position while moving. Dimensions while resizing. The inspector brings related
-                properties into view, highlights them, and updates values live.
+                Select text, an image, or a container and open <strong>Live CSS</strong>. Text starts
+                with <strong>Text color</strong> and typography. Containers show layout and spacing.
+                Use <strong>Show all CSS</strong> or the filter to find other browser properties.
               </p>
               <div class="property-chip">
-                <span>translate</span><b>24px 16px</b><span class="live-dot">LIVE</span>
+                <span>Text color</span><b>rgba(124, 54, 80, 1)</b><span class="live-dot">LIVE</span>
               </div>
             </article>
             <article>
               <span class="feature-number"
                 >[ 03 ] <svg><use href="#layers" /></svg
               ></span>
-              <h3>Room to experiment.</h3>
+              <h3>Resize from any side.</h3>
               <p>
-                Explore color, spacing, typography, size, and layer order. Undo a change. Hide an
-                object and bring it back with its Show hint. Keep panels out of your way.
+                Drag any corner to resize width and height together. Hover over the top, bottom,
+                left, or right border and drag to adjust one dimension. The cursor shows the
+                direction. Use <strong>Undo</strong> to reverse a resize.
               </p>
               <div class="keyboard-row">
                 <kbd>Ctrl</kbd><span>+</span><kbd>Z</kbd><span>One step back. Keep going.</span>
@@ -311,6 +315,31 @@
             </article>
           </div>
         </div>
+        <div class="feature-stack feature-workflows">
+          <article>
+            <h3>Pick a color and see its RGBA value.</h3>
+            <p>
+              Click the swatch at the right of a color field in <strong>Live CSS</strong>. Drag
+              across the spectrum and use the vertical slider to adjust brightness. The RGBA value
+              updates as you choose. Click <strong>OK</strong> to apply the color in preview or
+              <strong>Cancel</strong> to keep the previous value.
+            </p>
+          </article>
+          <article>
+            <h3>Put the controls on a second monitor.</h3>
+            <p>
+              Choose <strong>Open controls window</strong> and drag it to your other screen.
+              The floating toolbar and Live CSS keep their glass styling while the webpage and
+              selection handles stay in the original tab. Use <strong>Return controls to page</strong>
+              to bring them back. Available in compatible Chromium browsers.
+            </p>
+          </article>
+        </div>
+        <p class="feature-save-note">
+          To keep a supported edit after reloading localhost, connect the project folder, click
+          <strong>Apply changes in code</strong>, review the diff, and confirm.
+          <a href="#install">See the installation and editing guide</a>.
+        </p>
       </section>
       <section id="devtools" class="section wrap reveal devtools-section">
         <div class="section-heading">
