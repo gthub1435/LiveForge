@@ -228,7 +228,7 @@ review.addEventListener('click', (event) => {
 });
 const illustrations = {
   download:
-    '<div class="illus-window"><div class="illus-bar"><span>Downloads</span><span>↓</span></div><div class="illus-body"><div class="illus-row selected"><span>▣</span><b>LiveForge-v3.11.0-Glass-Branded-Setup.exe</b><small>v3.11</small></div><div class="illus-note">Open the downloaded Windows installer</div><div class="illus-cta">Run setup</div><p class="illus-note">Setup places the extension files in your user folder.</p></div></div>',
+    '<div class="illus-window"><div class="illus-bar"><span>Downloads</span><span>↓</span></div><div class="illus-body"><div class="illus-row selected"><span>▣</span><b>LiveForge-v3.11.1-Setup.exe</b><small>v3.11.1</small></div><div class="illus-note">Open the downloaded Windows installer</div><div class="illus-cta">Run setup</div><p class="illus-note">Setup places the extension files in your user folder.</p></div></div>',
   chrome:
     '<div class="illus-window"><div class="illus-bar"><span>chrome://extensions</span><span>Developer mode &nbsp; <i class="illus-switch"></i></span></div><div class="illus-body"><div class="illus-cta">Load unpacked</div><div class="illus-row selected"><span>▱</span><b>.live-layout-editor / extension</b></div><p class="illus-note">Select the extension folder created by setup.</p></div></div>',
   companion:

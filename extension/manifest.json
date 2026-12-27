@@ -1,0 +1,31 @@
+{
+  "manifest_version": 3,
+  "name": "LiveForge",
+  "version": "3.11.1",
+  "description": "Visual editing on websites, with reviewed source changes for connected local projects.",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "storage",
+    "nativeMessaging"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "LiveForge",
+    "default_icon": {
+      "16": "icons/logo-16.png",
+      "32": "icons/logo-32.png",
+      "48": "icons/logo-48.png"
+    }
+  },
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAx95rLf/ebs6ep92qMvlngwBj1+2raVs/iMydQGc542bUROx4wK1HfOGnd6aLjXwMO7/fK+hY8I0OW/V8ivf/FC0RloLXaf0Pd47ULkBLYHfMkxUtSJWahkm+hww0CxCM+SvlGnARE4klDJ9XGBoCjHwNIBiFn4JKDIloYaI6xxWznCV9AS+U570+yDgV/5dQ5FwiF3cS/CkmjhSwZexYTYUTpoHMfFxirlrobmcVPRaTtQKUKq8bHbuqIdIgS9DqySSeFU8khjycFoMnYQ/PIRhV6sV1jzP1C8/8a2s8lG/6SDzT94KWc0lxo4s/85jDCWxC0+85Gz305uchVJmX5QIDAQAB",
+  "icons": {
+    "16": "icons/logo-16.png",
+    "32": "icons/logo-32.png",
+    "48": "icons/logo-48.png",
+    "128": "icons/logo-128.png"
+  }
+}
