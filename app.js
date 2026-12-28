@@ -228,9 +228,9 @@ review.addEventListener('click', (event) => {
 });
 const illustrations = {
   download:
-    '<div class="illus-window"><div class="illus-bar"><span>Downloads</span><span>↓</span></div><div class="illus-body"><div class="illus-row selected"><span>▣</span><b>LiveForge-v3.11.1-Setup.exe</b><small>v3.11.1</small></div><div class="illus-note">Open the downloaded Windows installer</div><div class="illus-cta">Run setup</div><p class="illus-note">Setup places the extension files in your user folder.</p></div></div>',
+    '<div class="illus-window"><div class="illus-bar"><span>Downloads</span><span>↓</span></div><div class="illus-body"><div class="illus-row selected"><span>▣</span><b>LiveForge-v3.11.2-Setup.exe</b><small>v3.11.2</small></div><div class="illus-note">Open the downloaded Windows installer</div><div class="illus-cta">Run setup</div><p class="illus-note">Setup places the extension files in your user folder.</p></div></div>',
   chrome:
-    '<div class="illus-window"><div class="illus-bar"><span>chrome://extensions</span><span>Developer mode &nbsp; <i class="illus-switch"></i></span></div><div class="illus-body"><div class="illus-cta">Load unpacked</div><div class="illus-row selected"><span>▱</span><b>.live-layout-editor / extension</b></div><p class="illus-note">Select the extension folder created by setup.</p></div></div>',
+    '<div class="illus-window"><div class="illus-bar"><span>chrome://extensions</span><span>Developer mode &nbsp; <i class="illus-switch"></i></span></div><div class="illus-body"><div class="illus-cta">Load unpacked</div><div class="illus-row selected"><span>▱</span><b>.liveforge / extension</b></div><p class="illus-note">Select the extension folder created by setup.</p></div></div>',
   companion:
     '<div class="illus-window"><div class="illus-bar"><span>LiveForge setup</span><span>WINDOWS</span></div><div class="illus-body"><div class="illus-row"><span>▱</span><b>extension</b></div><div class="illus-row selected"><span>⌘</span><b>Local companion</b><small>INSTALLED BY SETUP</small></div><p class="illus-note">Requires Node.js 20+ and npm</p></div></div>',
   connect:
@@ -251,7 +251,7 @@ const localSteps = [
   {
     title: 'Load the Chrome extension',
     detail:
-      'Open <code>chrome://extensions</code>. Enable <strong>Developer mode</strong>, choose <strong>Load unpacked</strong>, and select <code>%USERPROFILE%&#92;.live-layout-editor&#92;extension</code>. Pin its icon for easy access.',
+      'Open <code>chrome://extensions</code>. Enable <strong>Developer mode</strong>, choose <strong>Load unpacked</strong>, and select <code>%USERPROFILE%&#92;.liveforge&#92;extension</code>. Pin its icon for easy access.',
     picture: 'chrome',
   },
   {

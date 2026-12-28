@@ -107,7 +107,7 @@ Exit edit mode remains a separate action.
 LOCAL SAVING TROUBLESHOOTING (3.4)
 - The popup shows the actual companion connection error if setup fails.
 - Run INSTALL-COMPANION.cmd from the complete extracted folder, not inside ZIP.
-  Its permanent runtime is %USERPROFILE%\.live-layout-editor\companion.
+  Its permanent runtime is %USERPROFILE%\.liveforge\companion.
 - Source mode needs a connected folder and Start local project editing.
   LOCAL PREVIEW alone cannot write code.
 - Drag and resize now preserve source identity for uninstrumented elements.

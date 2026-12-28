@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "LiveForge",
-  "version": "3.11.1",
+  "version": "3.11.2",
   "description": "Visual editing on websites, with reviewed source changes for connected local projects.",
   "permissions": [
     "activeTab",

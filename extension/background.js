@@ -1,5 +1,5 @@
 'use strict';
-const HOST = 'app.livelayout.companion';
+const HOST = 'app.liveforge.companion';
 const local = value => { try { const u = new URL(value); return ['http:', 'https:'].includes(u.protocol) && ['localhost', '127.0.0.1', '[::1]'].includes(u.hostname); } catch { return false; } };
 async function native(message) {
   const res = await chrome.runtime.sendNativeMessage(HOST, message);

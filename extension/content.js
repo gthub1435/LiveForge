@@ -2,8 +2,8 @@
 (async () => {
   const context = globalThis.__LLE_CONTEXT__;
   if (!context) return;
-  if (window.LiveLayoutEditor) window.LiveLayoutEditor.destroy();
-  if (document.querySelector('[data-live-layout-editor]')) throw new Error('Reload the page without the old script-based editor before using the extension.');
+  if (window.LiveForgeEditor) window.LiveForgeEditor.destroy();
+  if (document.querySelector('[data-live-forge-editor]')) throw new Error('Reload the page without the old script-based editor before using the extension.');
   const send = async message => { const result = await chrome.runtime.sendMessage({ kind: 'lle', ...message }); if (!result?.ok) throw new Error(result?.error || 'Extension connection lost'); return result.data; };
   let revision = 0;
   const anchor = node => { for (let p = node.parentElement; p; p = p.parentElement) for (const key of ["id", "data-name", "data-testid", "data-lle-id", ...(p.localName==="a"?["href"]:[])]) { const value = p.getAttribute(key); if (value && value.length <= 500) return { tag: p.localName, key, value }; } return null; }; const describe = node => ({ route: location.pathname, anchor: anchor(node), tag: node.localName, text: (node.children.length ? [...node.childNodes].filter(child => child.nodeType === Node.TEXT_NODE).map(child => child.data).join('') : node.textContent).slice(0, 2000), attrs: Object.fromEntries(['id', 'class', 'name', 'data-testid', 'data-lle-id', 'src', 'href', 'alt', 'placeholder', 'aria-label'].map(key => [key, (node.getAttribute(key) || '').slice(0, 2000)])) });

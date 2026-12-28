@@ -1,7 +1,7 @@
 # LiveForge — Website source
 
 Complete static website: HTML, CSS, JavaScript, logo, illustrated installation guide,
-interactive demo, and the v3.11.1 Windows installer.
+interactive demo, and the v3.11.2 Windows installer.
 
 ## No login required
 
@@ -47,8 +47,8 @@ index.html — page content, sections, links and SVG icons
 style.css — layout, responsive styling and animations
 app.js — interactive demo, installation guide, cursor and motion controls
 assets/logo.png — logo
-LiveForge-v3.11.1-Setup.exe — current Windows installer
-extension/ — unpacked LiveForge extension included in the Windows installerHOW-TO-USE.txt — extension usage instructionsLiveForge 3.11.1 adds focused Live CSS controls, a continuous RGBA color picker,corner and border resizing, selection controls that stay inside the viewport,and a separate controls window in compatible Chromium browsers.
+LiveForge-v3.11.2-Setup.exe — current Windows installer
+extension/ — unpacked LiveForge extension included in the Windows installerHOW-TO-USE.txt — extension usage instructionsLiveForge 3.11.2 adds focused Live CSS controls, a continuous RGBA color picker,corner and border resizing, selection controls that stay inside the viewport,and a separate controls window in compatible Chromium browsers.
 
 Set your GitHub repository URL in repository.js. Both GitHub buttons use that
 single setting. See SET-GITHUB-LINK.txt for instructions.
